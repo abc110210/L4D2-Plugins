@@ -1,2 +1,2 @@
-# L4D2-Plugins
-L4D2插件合集
+# ControlTank
+L4D2随机挑选玩家控制tank
