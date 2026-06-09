@@ -1,2 +1,2 @@
-# L4D2-Plugins
-L4D2插件合集
+# SuperTank
+L4D2超级坦克
