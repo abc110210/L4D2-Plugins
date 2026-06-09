@@ -1,2 +1,2 @@
-# L4D2-Plugins
-L4D2插件合集
+# PovTank
+L4D2玩家可以通过指令切换到Tank视角
